@@ -93,7 +93,7 @@ export default function HeroSection() {
                   </span>
                 </div>
                 <span className="rounded-md bg-white/8 px-2.5 py-1 text-[11px] font-medium text-slate-300">
-                  DALI METHOD
+                  Darly Method
                 </span>
               </div>
 

@@ -12,7 +12,7 @@ export default function PhilosophySection() {
         <div className="mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border border-gold-400/40 bg-gold-50 px-3.5 py-1 text-[12px] font-bold tracking-wider text-gold-600">
             <Sparkles className="h-3.5 w-3.5" />
-            DALI PHILOSOPHY
+            Darly Philosophy
           </span>
           <h2 className="mt-4 text-[26px] leading-[1.3] font-extrabold tracking-tight text-navy-900 sm:text-[36px]">
             천재들의 사고방식을 훔치다.
@@ -76,7 +76,7 @@ export default function PhilosophySection() {
                     기존 암기·유형 학습
                   </th>
                   <th className="w-[44%] bg-navy-900 px-6 py-4 font-bold text-gold-300">
-                    달리수학 (DALI MATH)
+                    달리수학 (Darly Math)
                   </th>
                 </tr>
               </thead>

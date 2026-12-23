@@ -11,7 +11,7 @@ export default function Footer() {
               <span className="text-xl font-extrabold text-white">
                 {SITE_INFO.brandName}
               </span>
-              <span className="text-[11px] font-semibold tracking-[0.18em] text-gold-400">
+              <span className="text-[11px] font-semibold tracking-[0.08em] text-gold-400">
                 {SITE_INFO.brandEn}
               </span>
             </div>
@@ -67,7 +67,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-6 flex flex-col items-start justify-between gap-2 text-[12px] text-slate-500 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} 달리수학 (DALI MATH). All rights reserved.</p>
+          <p>© {new Date().getFullYear()} 달리수학 (Darly Math). All rights reserved.</p>
           <p>예시 정보·사례는 실제 학원 운영 정보로 간편 교체 가능합니다.</p>
         </div>
       </div>

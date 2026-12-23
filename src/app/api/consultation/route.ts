@@ -94,7 +94,7 @@ export async function POST(request: Request) {
   }
 
   const now = new Date();
-  const id = `DALI-${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+  const id = `Darly-${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
 
   // --------------------------------------------------------------------------
   // 실제 운영 연동 지점:

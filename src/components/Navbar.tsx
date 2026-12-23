@@ -65,7 +65,7 @@ export default function Navbar() {
             <span className="text-lg font-extrabold tracking-tight text-navy-900">
               {SITE_INFO.brandName}
             </span>
-            <span className="mt-0.5 text-[10px] font-semibold tracking-[0.18em] text-gold-600">
+            <span className="mt-0.5 text-[10px] font-semibold tracking-[0.08em] text-gold-600">
               {SITE_INFO.brandEn}
             </span>
           </div>
