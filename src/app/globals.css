@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  /* 브랜드 컬러 시스템 — A. 신뢰·전문형 (Deep Navy + Slate + Warm Gold) */
+  --color-navy-950: #091428;
+  --color-navy-900: #0f1f3d;
+  --color-navy-800: #183059;
+  --color-navy-700: #234275;
+
+  --color-gold-600: #9f7520;
+  --color-gold-500: #b88b2f;
+  --color-gold-400: #c89b3c;
+  --color-gold-300: #dfb964;
+  --color-gold-50: #fbf5e6;
+
+  --color-slate-ink: #0f172a;
+  --color-slate-body: #334155;
+  --color-slate-muted: #64748b;
+  --color-slate-surface: #f8fafc;
+  --color-slate-border: #e2e8f0;
+
+  --font-sans: "Pretendard Variable", "Pretendard", -apple-system,
+    BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic",
+    "Segoe UI", Roboto, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #0f172a;
+    background-color: #ffffff;
+  }
+
+  body {
+    overflow-x: hidden;
+    word-break: keep-all;
+  }
+
+  /* 앵커 스크롤 시 고정 헤더 높이 보정 */
+  section[id] {
+    scroll-margin-top: 84px;
+  }
+}
+
+/* 은은한 기하학적 수학 좌표 그리드 패턴 (딥 네이비 배경용) */
+.bg-math-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(255, 255, 255, 0.045) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* 밝은 섹션용 미세 노트 그리드 */
+.bg-paper-grid {
+  background-image: linear-gradient(
+      to right,
+      rgba(15, 31, 61, 0.035) 1px,
+      transparent 1px
+    ),
+    linear-gradient(to bottom, rgba(15, 31, 61, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
